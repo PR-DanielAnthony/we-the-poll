@@ -1,0 +1,66 @@
+/* #region poll */
+.poll {
+    width: 70vw;
+    color: black;
+    background-color: white;
+    border: 3px solid white;
+    border-radius: 25px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.poll:hover {
+    box-shadow: 0 20px 0 -10px rgba(95, 158, 160, 0.5);
+    transform: scale(1.1);
+    z-index: 1;
+}
+
+.poll:hover .answers {
+    max-height: 50px;
+    opacity: 1;
+}
+
+.poll-status {
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+/* #endregion */
+
+/* #region poll data */
+.poll-data {
+    display: flex;
+    flex-direction: column;
+    font-size: large;
+    color: white;
+    background: linear-gradient(black 60%, grey);
+}
+
+.poll-data p {
+    display: flex;
+    justify-content: center;
+}
+
+/* #endregion */
+
+/* #region answers */
+.answers {
+    display: flex;
+    justify-content: space-around;
+    opacity: 0;
+    max-height: 10px;
+    transition: 0.3s ease;
+}
+
+.answers p:nth-of-type(1) {
+    color: magenta;
+}
+
+.answers p:nth-of-type(2) {
+    color: limegreen;
+}
+
+/* #endregion */

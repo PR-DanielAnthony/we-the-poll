@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is your favorite color?",
+    "option1": "Red",
+    "option2": "Blue"
+  },
+  {
+    "question": "Do you like coffee?",
+    "option1": "Yes",
+    "option2": "No"
+  },
+  {
+    "question": "Which programming language do you prefer?",
+    "option1": "PHP",
+    "option2": "Python"
+  },
+  {
+    "question": "Is pineapple on pizza acceptable?",
+    "option1": "Of course!",
+    "option2": "Absolutely not"
+  },
+  {
+    "question": "What's your favorite season?",
+    "option1": "Summer",
+    "option2": "Winter"
+  },
+  {
+    "question": "What's your favorite ice cream?",
+    "option1": "Vanilla",
+    "option2": "Chocolate"
+  }
+]
